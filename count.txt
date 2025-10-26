@@ -1,0 +1,8 @@
+output:1
+input:1
+java:1
+di:1
+ayo:1
+belajar:1
+semau:1
+halo:1
